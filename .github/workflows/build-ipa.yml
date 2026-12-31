@@ -13,6 +13,7 @@ on:
     inputs:
       ipa_url:
         description: "Direct link to a stock, decrypted Spotify 9.2.4 IPA (build 920402656); required"
+        default: "https://armconverter.com/decryptedappstore/download/324684580/com.spotify.client/9.2.10?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxNDU3MDAwNyIsImlhdCI6MTc5ODY5NTgxNiwiZXhwIjoxNzk4NzA2NjE2LCJhcHBpZCI6MzI0Njg0NTgwLCJhcHB2ZXIiOiI5LjIuMTAifQ.E7MADr4B0qs1bXiOwuNxODCwyOH26M60vXzTBhZ511c"
         required: true
         type: string
       mode:
